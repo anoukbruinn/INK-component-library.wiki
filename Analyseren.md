@@ -2,7 +2,7 @@
 
 je een component library hebt gemaakt. je hebt gewerkt volgens de verschillende fases van de development-lifecycle je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden) de website op Github staat en een live url heeft
 
-Analyseren:
+# Analyseren:
 ## Teamcanvas:
 Onlangs hebben we als team een Team Canvas ingevuld, waarbij we onze kwaliteiten en kennis deelden. Deze oefening heeft ons geholpen om elkaars sterke punten te begrijpen en te ontdekken hoe we als team kunnen groeien. Het heeft niet alleen onze professionele capaciteiten versterkt, maar ook onze onderlinge relaties. We geloven dat dit een solide basis heeft gelegd voor een succesvolle samenwerking.
 
