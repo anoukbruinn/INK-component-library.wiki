@@ -28,7 +28,7 @@
 * Betrokken en aanwezig
 * Oplossingsvermogen
 * Flexibel inzetbaar
-Suus
+## Suus
 ### Tips :
 
 * Iets meer betrokken (inzet tonen)
