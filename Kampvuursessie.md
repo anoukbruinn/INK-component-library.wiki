@@ -53,9 +53,9 @@ Betrokken
 * Je probeert echt goed je best te doen
 
 ## Wat gaan we beter doen?
-Een nieuw planbord maken
-Goed pokeren (Echt goed kijken wat het meeste tijd gaat kosten)
-Opnieuw het teamcanvas invullen
-Scrum en Agile toepassen
-Meer standups ipv teams
-Code afspraken maken ( Mobile first en Media queries )
+* Een nieuw planbord maken
+* Goed pokeren (Echt goed kijken wat het meeste tijd gaat kosten)
+* Opnieuw het teamcanvas invullen
+* Scrum en Agile toepassen
+* Meer standups ipv teams
+* Code afspraken maken ( Mobile first en Media queries )
